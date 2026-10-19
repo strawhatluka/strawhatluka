@@ -32,7 +32,7 @@ Add job listings with AI-powered resume tailoring
 
 → [Merged PR #2788](https://github.com/reactive-resume/reactive-resume/pull/2788)
 
-Tech: TypeScript · CSS · JavaScript
+Tech: TypeScript · JavaScript · CSS
 <!-- OSS_CONTRIBUTIONS:END -->
 
 ---
@@ -40,7 +40,7 @@ Tech: TypeScript · CSS · JavaScript
 ## 🔭 Currently Building
 
 <!-- CURRENTLY_BUILDING:START -->
-Currently building: [sunny-stack](https://github.com/strawhatluka/sunny-stack) — No description (last pushed: May 1, 2026)
+Currently building: [paperclip](https://github.com/strawhatluka/paperclip) — The open-source app everyone uses to manage agents at work (last pushed: October 16, 2026)
 <!-- CURRENTLY_BUILDING:END -->
 
 ---
