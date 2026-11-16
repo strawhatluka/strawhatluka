@@ -32,7 +32,7 @@ Add job listings with AI-powered resume tailoring
 
 → [Merged PR #2788](https://github.com/reactive-resume/reactive-resume/pull/2788)
 
-Tech: TypeScript · Kotlin · JavaScript
+Tech: TypeScript · JavaScript · CSS
 <!-- OSS_CONTRIBUTIONS:END -->
 
 ---
