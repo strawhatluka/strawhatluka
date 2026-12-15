@@ -40,7 +40,7 @@ Tech: TypeScript · JavaScript · CSS
 ## 🔭 Currently Building
 
 <!-- CURRENTLY_BUILDING:START -->
-Currently building: [paperclip](https://github.com/strawhatluka/paperclip) — The open-source app everyone uses to manage agents at work (last pushed: October 16, 2026)
+Currently building: [sunny-stack](https://github.com/strawhatluka/sunny-stack) — No description (last pushed: December 14, 2026)
 <!-- CURRENTLY_BUILDING:END -->
 
 ---
